@@ -1,0 +1,3 @@
+chai_type="Ginger Chai"
+customer_name="Priya"
+print(f"Order For {customer_name} : {chai_type} please")
